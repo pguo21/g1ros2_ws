@@ -1,0 +1,24 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from active_vision_interfaces/msg/YoloGraspPose.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Pose.idl"
+#include "std_msgs/msg/Header.idl"
+
+module active_vision_interfaces {
+  module msg {
+    struct YoloGraspPose {
+      int32 object_id;
+
+      string object_name;
+
+      string object_type;
+
+      std_msgs::msg::Header header;
+
+      geometry_msgs::msg::Pose pose;
+
+      double confidence;
+    };
+  };
+};

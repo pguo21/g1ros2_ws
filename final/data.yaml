@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 7
+names: ['daobing', 'jiandao', 'lagou', 'niezi', 'qianzi', 'small niezi', 'wangoujian']
+
+roboflow:
+  workspace: surgery-tools-y821f
+  project: surgery-tools-dwgyh
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/surgery-tools-y821f/surgery-tools-dwgyh/dataset/2

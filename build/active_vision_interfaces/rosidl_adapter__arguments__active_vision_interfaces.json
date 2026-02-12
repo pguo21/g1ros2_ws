@@ -1,0 +1,7 @@
+{
+  "package_name": "active_vision_interfaces",
+  "non_idl_tuples": [
+    "/home/ntu/g1ros2_ws/src/active_vision_interfaces:msg/YoloGraspPose.msg",
+    "/home/ntu/g1ros2_ws/src/active_vision_interfaces:msg/YoloGraspPoseArray.msg"
+  ]
+}

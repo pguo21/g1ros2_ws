@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 7
+names: ['Ringed hook', 'forceps', 'hook', 'pincers', 'pincette', 'scissor', 'shank']
+
+roboflow:
+  workspace: surgery-tools-y821f
+  project: tools-ggif1
+  version: 1
+  license: MIT
+  url: https://universe.roboflow.com/surgery-tools-y821f/tools-ggif1/dataset/1

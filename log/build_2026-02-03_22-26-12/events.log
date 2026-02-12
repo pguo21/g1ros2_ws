@@ -1,0 +1,89 @@
+[0.000000] (-) TimerEvent: {}
+[0.000189] (-) JobUnselected: {'identifier': 'realsense2_camera'}
+[0.000206] (-) JobUnselected: {'identifier': 'realsense2_camera_msgs'}
+[0.000216] (-) JobUnselected: {'identifier': 'realsense2_description'}
+[0.000226] (active_vision_interfaces) JobQueued: {'identifier': 'active_vision_interfaces', 'dependencies': OrderedDict()}
+[0.000238] (active_vision_pkg) JobQueued: {'identifier': 'active_vision_pkg', 'dependencies': OrderedDict([('active_vision_interfaces', '/home/ntu/g1ros2_ws/install/active_vision_interfaces')])}
+[0.000455] (active_vision_interfaces) JobStarted: {'identifier': 'active_vision_interfaces'}
+[0.005310] (active_vision_interfaces) JobProgress: {'identifier': 'active_vision_interfaces', 'progress': 'cmake'}
+[0.005745] (active_vision_interfaces) Command: {'cmd': ['/home/ntu/.local/bin/cmake', '/home/ntu/g1ros2_ws/src/active_vision_interfaces', '-DCMAKE_INSTALL_PREFIX=/home/ntu/g1ros2_ws/install/active_vision_interfaces'], 'cwd': '/home/ntu/g1ros2_ws/build/active_vision_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('SVGA_VGPU10', '0'), ('USER', 'ntu'), ('LC_TIME', 'en_SG.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ntu'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/ntu/g1ros2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'en_SG.UTF-8'), ('MANAGERPID', '1147'), ('SYSTEMD_EXEC_PID', '1735'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '2715179'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ntu/g1ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ntu'), ('JOURNAL_STREAM', '8:13596'), ('_', '/home/ntu/.local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ntu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/usr/local/bin:/home/ntu/miniconda3/condabin:/opt/ros/humble/bin:/home/ntu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ntu-MIC-770V3W:@/tmp/.ICE-unix/1347,unix/ntu-MIC-770V3W:/tmp/.ICE-unix/1347'), ('INVOCATION_ID', '7e654f10df94432f89aa014a63916e78'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_SG.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'en_SG.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.D1XYI3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/ntu/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_SG.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:7f12daa8-4eb2-4bea-8386-96297c7ec708'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_SG.UTF-8'), ('LC_IDENTIFICATION', 'en_SG.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ntu/g1ros2_ws/build/active_vision_interfaces'), ('QT_QPA_PLATFORM', 'xcb'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/ntu/miniconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ntu/g1ros2_ws/build/active_vision_pkg:/home/ntu/g1ros2_ws/install/active_vision_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_SG.UTF-8'), ('LC_PAPER', 'en_SG.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/usr/local/lib/cmake/realsense2:')]), 'shell': False}
+[0.059136] (active_vision_interfaces) StderrLine: {'line': b'\x1b[0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):\n'}
+[0.059289] (active_vision_interfaces) StderrLine: {'line': b'  Compatibility with CMake < 3.10 will be removed from a future version of\n'}
+[0.059327] (active_vision_interfaces) StderrLine: {'line': b'  CMake.\n'}
+[0.059358] (active_vision_interfaces) StderrLine: {'line': b'\n'}
+[0.059385] (active_vision_interfaces) StderrLine: {'line': b'  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax\n'}
+[0.059411] (active_vision_interfaces) StderrLine: {'line': b'  to tell CMake that the project requires at least <min> but has been updated\n'}
+[0.059441] (active_vision_interfaces) StderrLine: {'line': b'  to work with policies introduced by <max> or earlier.\n'}
+[0.059468] (active_vision_interfaces) StderrLine: {'line': b'\n'}
+[0.059493] (active_vision_interfaces) StderrLine: {'line': b'\x1b[0m\n'}
+[0.097226] (active_vision_interfaces) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.099801] (-) TimerEvent: {}
+[0.137931] (active_vision_interfaces) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.143661] (active_vision_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.187153] (active_vision_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.198651] (active_vision_interfaces) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.199051] (active_vision_interfaces) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.199397] (active_vision_interfaces) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.199865] (-) TimerEvent: {}
+[0.209124] (active_vision_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.261279] (active_vision_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.273880] (active_vision_interfaces) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.274279] (active_vision_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.274921] (active_vision_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.281770] (active_vision_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.299939] (-) TimerEvent: {}
+[0.400112] (-) TimerEvent: {}
+[0.403295] (active_vision_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter\n'}
+[0.469326] (active_vision_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.471461] (active_vision_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.476599] (active_vision_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.500182] (-) TimerEvent: {}
+[0.509922] (active_vision_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.538072] (active_vision_interfaces) StdoutLine: {'line': b'-- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)\n'}
+[0.562119] (active_vision_interfaces) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[0.600251] (-) TimerEvent: {}
+[0.700404] (-) TimerEvent: {}
+[0.800142] (active_vision_interfaces) StderrLine: {'line': b"Error parsing '/home/ntu/g1ros2_ws/src/active_vision_interfaces/package.xml':\n"}
+[0.800465] (-) TimerEvent: {}
+[0.827300] (active_vision_interfaces) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[0.827383] (active_vision_interfaces) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 610, in parse_package_string\n'}
+[0.827608] (active_vision_interfaces) StderrLine: {'line': b'    root = dom.parseString(data)\n'}
+[0.827670] (active_vision_interfaces) StderrLine: {'line': b'  File "/usr/lib/python3.10/xml/dom/minidom.py", line 2000, in parseString\n'}
+[0.828368] (active_vision_interfaces) StderrLine: {'line': b'    return expatbuilder.parseString(string)\n'}
+[0.828433] (active_vision_interfaces) StderrLine: {'line': b'  File "/usr/lib/python3.10/xml/dom/expatbuilder.py", line 925, in parseString\n'}
+[0.828808] (active_vision_interfaces) StderrLine: {'line': b'    return builder.parseString(string)\n'}
+[0.828877] (active_vision_interfaces) StderrLine: {'line': b'  File "/usr/lib/python3.10/xml/dom/expatbuilder.py", line 223, in parseString\n'}
+[0.828959] (active_vision_interfaces) StderrLine: {'line': b'    parser.Parse(string, True)\n'}
+[0.829078] (active_vision_interfaces) StderrLine: {'line': b'xml.parsers.expat.ExpatError: not well-formed (invalid token): line 3, column 16\n'}
+[0.829137] (active_vision_interfaces) StderrLine: {'line': b'\n'}
+[0.829193] (active_vision_interfaces) StderrLine: {'line': b'During handling of the above exception, another exception occurred:\n'}
+[0.829248] (active_vision_interfaces) StderrLine: {'line': b'\n'}
+[0.829304] (active_vision_interfaces) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[0.829359] (active_vision_interfaces) StderrLine: {'line': b'  File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 150, in <module>\n'}
+[0.829415] (active_vision_interfaces) StderrLine: {'line': b'    main()\n'}
+[0.829469] (active_vision_interfaces) StderrLine: {'line': b'  File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 53, in main\n'}
+[0.829526] (active_vision_interfaces) StderrLine: {'line': b'    raise e\n'}
+[0.829581] (active_vision_interfaces) StderrLine: {'line': b'  File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 49, in main\n'}
+[0.829636] (active_vision_interfaces) StderrLine: {'line': b'    package = parse_package_string(\n'}
+[0.829703] (active_vision_interfaces) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 612, in parse_package_string\n'}
+[0.829758] (active_vision_interfaces) StderrLine: {'line': b"    raise InvalidPackage('The manifest contains invalid XML:\\n%s' % ex, filename)\n"}
+[0.829823] (active_vision_interfaces) StderrLine: {'line': b"catkin_pkg.package.InvalidPackage: Error(s) in package '/home/ntu/g1ros2_ws/src/active_vision_interfaces/package.xml':\n"}
+[0.829881] (active_vision_interfaces) StderrLine: {'line': b'The manifest contains invalid XML:\n'}
+[0.829937] (active_vision_interfaces) StderrLine: {'line': b'not well-formed (invalid token): line 3, column 16\n'}
+[0.838140] (active_vision_interfaces) StderrLine: {'line': b'\x1b[31mCMake Error at /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):\n'}
+[0.838235] (active_vision_interfaces) StderrLine: {'line': b'  execute_process(/usr/bin/python3\n'}
+[0.838295] (active_vision_interfaces) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py\n'}
+[0.838371] (active_vision_interfaces) StderrLine: {'line': b'  /home/ntu/g1ros2_ws/src/active_vision_interfaces/package.xml\n'}
+[0.838471] (active_vision_interfaces) StderrLine: {'line': b'  /home/ntu/g1ros2_ws/build/active_vision_interfaces/ament_cmake_core/package.cmake)\n'}
+[0.838534] (active_vision_interfaces) StderrLine: {'line': b'  returned error code 1\n'}
+[0.838594] (active_vision_interfaces) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[0.838654] (active_vision_interfaces) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)\n'}
+[0.838714] (active_vision_interfaces) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:226 (ament_package_xml)\n'}
+[0.838774] (active_vision_interfaces) StderrLine: {'line': b'  CMakeLists.txt:11 (rosidl_generate_interfaces)\n'}
+[0.838913] (active_vision_interfaces) StderrLine: {'line': b'\n'}
+[0.838955] (active_vision_interfaces) StderrLine: {'line': b'\x1b[0m\n'}
+[0.838987] (active_vision_interfaces) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[0.844594] (active_vision_interfaces) CommandEnded: {'returncode': 1}
+[0.845131] (active_vision_interfaces) JobEnded: {'identifier': 'active_vision_interfaces', 'rc': 1}
+[0.855520] (active_vision_pkg) JobSkipped: {'identifier': 'active_vision_pkg'}
+[0.855538] (-) EventReactorShutdown: {}

@@ -1,0 +1,2 @@
+[console_scripts]
+grasp_pose_publisher = active_vision_pkg.grasp_pose_publisher:main

@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-3e93ca5f7bb1de1cf994.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "active_vision_interfaces__py",
+					"jsonFile" : "directory-active_vision_interfaces__py-97ff6694569cac6578cf.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/ntu/g1ros2_ws/build/active_vision_interfaces/active_vision_interfaces__py",
+					"targetIndexes" : 
+					[
+						2
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "active_vision_interfaces",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "active_vision_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-active_vision_interfaces-9958d6119dc63c1dfcb4.json",
+					"name" : "active_vision_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "active_vision_interfaces__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-active_vision_interfaces__cpp-24f7c907edf6faec66e7.json",
+					"name" : "active_vision_interfaces__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "active_vision_interfaces__py::@814313a3779c0dc84d5d",
+					"jsonFile" : "target-active_vision_interfaces__py-ecf4a71a1a0ffcb2cd8f.json",
+					"name" : "active_vision_interfaces__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "active_vision_interfaces__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-active_vision_interfaces__rosidl_generator_c-bc6f919077b3e434daeb.json",
+					"name" : "active_vision_interfaces__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "active_vision_interfaces__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-active_vision_interfaces__rosidl_generator_py-27920fc83450c5298200.json",
+					"name" : "active_vision_interfaces__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "active_vision_interfaces__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-active_vision_interfaces__rosidl_typesupport_c-ca6306a039724ab1d38d.json",
+					"name" : "active_vision_interfaces__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "active_vision_interfaces__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-active_vision_interfaces__rosidl_typesupport_c__pyext-13a9b90515ef6832b5d9.json",
+					"name" : "active_vision_interfaces__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "active_vision_interfaces__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-active_vision_interfaces__rosidl_typesupport_cpp-467619c34ae8648158dd.json",
+					"name" : "active_vision_interfaces__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "active_vision_interfaces__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-active_vision_interfaces__rosidl_typesupport_fastrtps_c-5462bec15ba3e0d0dfaa.json",
+					"name" : "active_vision_interfaces__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "active_vision_interfaces__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-active_vision_interfaces__rosidl_typesupport_fastrtps_c__pyext-2de4ac0939fd7c8f307d.json",
+					"name" : "active_vision_interfaces__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "active_vision_interfaces__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-active_vision_interfaces__rosidl_typesupport_fastrtps_cpp-de75ad953446e6db542b.json",
+					"name" : "active_vision_interfaces__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "active_vision_interfaces__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-active_vision_interfaces__rosidl_typesupport_introspection_c-98e99e76e5dd87bc3999.json",
+					"name" : "active_vision_interfaces__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "active_vision_interfaces__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-active_vision_interfaces__rosidl_typesupport_introspection_c__pyext-73d03f7d46df15826b3f.json",
+					"name" : "active_vision_interfaces__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "active_vision_interfaces__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-active_vision_interfaces__rosidl_typesupport_introspection_cpp-697b0582a3398e225936.json",
+					"name" : "active_vision_interfaces__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "active_vision_interfaces_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-active_vision_interfaces_uninstall-e997580c6526afc5a689.json",
+					"name" : "active_vision_interfaces_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_active_vision_interfaces_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_active_vision_interfaces_egg-da207ca2e288e21f5908.json",
+					"name" : "ament_cmake_python_build_active_vision_interfaces_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_active_vision_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_active_vision_interfaces-b2e0e4964b240a74d44b.json",
+					"name" : "ament_cmake_python_copy_active_vision_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-c43f2629d4c65682aea6.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ntu/g1ros2_ws/build/active_vision_interfaces",
+		"source" : "/home/ntu/g1ros2_ws/src/active_vision_interfaces"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

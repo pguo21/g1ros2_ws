@@ -1,0 +1,37 @@
+[0.754s] Invoking command in '/home/ntu/g1ros2_ws/src/active_vision_pkg': CMAKE_PREFIX_PATH=/home/ntu/g1ros2_ws/install/active_vision_interfaces:/usr/local/lib/cmake/realsense2 PYTHONPATH=/home/ntu/g1ros2_ws/build/active_vision_pkg/prefix_override:/home/ntu/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/ntu/g1ros2_ws/install/active_vision_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/active_vision_pkg build --build-base /home/ntu/g1ros2_ws/build/active_vision_pkg/build install --record /home/ntu/g1ros2_ws/build/active_vision_pkg/install.log --single-version-externally-managed install_data
+[1.068s] running egg_info
+[1.069s] creating ../../build/active_vision_pkg/active_vision_pkg.egg-info
+[1.080s] writing ../../build/active_vision_pkg/active_vision_pkg.egg-info/PKG-INFO
+[1.081s] writing dependency_links to ../../build/active_vision_pkg/active_vision_pkg.egg-info/dependency_links.txt
+[1.081s] writing entry points to ../../build/active_vision_pkg/active_vision_pkg.egg-info/entry_points.txt
+[1.081s] writing requirements to ../../build/active_vision_pkg/active_vision_pkg.egg-info/requires.txt
+[1.081s] writing top-level names to ../../build/active_vision_pkg/active_vision_pkg.egg-info/top_level.txt
+[1.081s] writing manifest file '../../build/active_vision_pkg/active_vision_pkg.egg-info/SOURCES.txt'
+[1.106s] reading manifest file '../../build/active_vision_pkg/active_vision_pkg.egg-info/SOURCES.txt'
+[1.107s] writing manifest file '../../build/active_vision_pkg/active_vision_pkg.egg-info/SOURCES.txt'
+[1.107s] running build
+[1.107s] running build_py
+[1.107s] creating /home/ntu/g1ros2_ws/build/active_vision_pkg/build
+[1.107s] creating /home/ntu/g1ros2_ws/build/active_vision_pkg/build/lib
+[1.107s] creating /home/ntu/g1ros2_ws/build/active_vision_pkg/build/lib/active_vision_pkg
+[1.107s] copying active_vision_pkg/__init__.py -> /home/ntu/g1ros2_ws/build/active_vision_pkg/build/lib/active_vision_pkg
+[1.107s] copying active_vision_pkg/grasp_pose_publisher.py -> /home/ntu/g1ros2_ws/build/active_vision_pkg/build/lib/active_vision_pkg
+[1.107s] running install
+[1.111s] running install_lib
+[1.124s] creating /home/ntu/g1ros2_ws/install/active_vision_pkg/lib/python3.10/site-packages/active_vision_pkg
+[1.124s] copying /home/ntu/g1ros2_ws/build/active_vision_pkg/build/lib/active_vision_pkg/__init__.py -> /home/ntu/g1ros2_ws/install/active_vision_pkg/lib/python3.10/site-packages/active_vision_pkg
+[1.124s] copying /home/ntu/g1ros2_ws/build/active_vision_pkg/build/lib/active_vision_pkg/grasp_pose_publisher.py -> /home/ntu/g1ros2_ws/install/active_vision_pkg/lib/python3.10/site-packages/active_vision_pkg
+[1.124s] byte-compiling /home/ntu/g1ros2_ws/install/active_vision_pkg/lib/python3.10/site-packages/active_vision_pkg/__init__.py to __init__.cpython-310.pyc
+[1.124s] byte-compiling /home/ntu/g1ros2_ws/install/active_vision_pkg/lib/python3.10/site-packages/active_vision_pkg/grasp_pose_publisher.py to grasp_pose_publisher.cpython-310.pyc
+[1.126s] running install_data
+[1.126s] creating /home/ntu/g1ros2_ws/install/active_vision_pkg/share/ament_index
+[1.126s] creating /home/ntu/g1ros2_ws/install/active_vision_pkg/share/ament_index/resource_index
+[1.126s] creating /home/ntu/g1ros2_ws/install/active_vision_pkg/share/ament_index/resource_index/packages
+[1.126s] copying resource/active_vision_pkg -> /home/ntu/g1ros2_ws/install/active_vision_pkg/share/ament_index/resource_index/packages
+[1.126s] copying package.xml -> /home/ntu/g1ros2_ws/install/active_vision_pkg/share/active_vision_pkg
+[1.126s] running install_egg_info
+[1.139s] Copying ../../build/active_vision_pkg/active_vision_pkg.egg-info to /home/ntu/g1ros2_ws/install/active_vision_pkg/lib/python3.10/site-packages/active_vision_pkg-0.0.0-py3.10.egg-info
+[1.139s] running install_scripts
+[1.188s] Installing grasp_pose_publisher script to /home/ntu/g1ros2_ws/install/active_vision_pkg/lib/active_vision_pkg
+[1.189s] writing list of installed files to '/home/ntu/g1ros2_ws/build/active_vision_pkg/install.log'
+[1.212s] Invoked command in '/home/ntu/g1ros2_ws/src/active_vision_pkg' returned '0': CMAKE_PREFIX_PATH=/home/ntu/g1ros2_ws/install/active_vision_interfaces:/usr/local/lib/cmake/realsense2 PYTHONPATH=/home/ntu/g1ros2_ws/build/active_vision_pkg/prefix_override:/home/ntu/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/ntu/g1ros2_ws/install/active_vision_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/active_vision_pkg build --build-base /home/ntu/g1ros2_ws/build/active_vision_pkg/build install --record /home/ntu/g1ros2_ws/build/active_vision_pkg/install.log --single-version-externally-managed install_data

@@ -1,0 +1,4 @@
+source;share/active_vision_interfaces/local_setup.bash
+source;share/active_vision_interfaces/local_setup.dsv
+source;share/active_vision_interfaces/local_setup.sh
+source;share/active_vision_interfaces/local_setup.zsh

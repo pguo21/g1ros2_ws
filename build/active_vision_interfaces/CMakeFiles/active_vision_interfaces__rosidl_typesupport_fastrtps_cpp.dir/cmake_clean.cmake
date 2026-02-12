@@ -1,0 +1,17 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/active_vision_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/active_vision_interfaces/msg/detail/dds_fastrtps/yolo_grasp_pose__type_support.cpp.o"
+  "CMakeFiles/active_vision_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/active_vision_interfaces/msg/detail/dds_fastrtps/yolo_grasp_pose__type_support.cpp.o.d"
+  "CMakeFiles/active_vision_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/active_vision_interfaces/msg/detail/dds_fastrtps/yolo_grasp_pose_array__type_support.cpp.o"
+  "CMakeFiles/active_vision_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/active_vision_interfaces/msg/detail/dds_fastrtps/yolo_grasp_pose_array__type_support.cpp.o.d"
+  "libactive_vision_interfaces__rosidl_typesupport_fastrtps_cpp.pdb"
+  "libactive_vision_interfaces__rosidl_typesupport_fastrtps_cpp.so"
+  "rosidl_typesupport_fastrtps_cpp/active_vision_interfaces/msg/detail/dds_fastrtps/yolo_grasp_pose__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/active_vision_interfaces/msg/detail/dds_fastrtps/yolo_grasp_pose_array__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/active_vision_interfaces/msg/detail/yolo_grasp_pose__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/active_vision_interfaces/msg/detail/yolo_grasp_pose_array__rosidl_typesupport_fastrtps_cpp.hpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/active_vision_interfaces__rosidl_typesupport_fastrtps_cpp.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

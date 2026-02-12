@@ -1,0 +1,41 @@
+daobing:
+  path: "templates_lib/daobing.png"
+  grasp_center: [1371, 147] # 替换为你测量的值
+  physical_width_mm: 10.0
+
+jiandao:
+  path: "templates_lib/jiandao.png"
+  grasp_center: [1794, 549] # 替换为你测量的值
+  physical_width_mm: 11.0
+
+lagou:
+  path: "templates_lib/lagou.png"
+  grasp_center: [2164, 1608] # 替换为你测量的值
+  physical_width_mm: 17.0
+
+niezi:
+  path: "templates_lib/niezi.png"
+  grasp_center: [1169, 156] # 替换为你测量的值
+  physical_width_mm: 5.0
+
+qianzi:
+  path: "templates_lib/qianzi.png"
+  grasp_center: [1371, 748] # 替换为你测量的值
+  physical_width_mm: 17.0
+
+wangoujian:
+  path: "templates_lib/wangoujian.png"
+  grasp_center: [1351, 741] # 替换为你测量的值
+  physical_width_mm: 15.0
+
+xiaoniezi:
+  path: "templates_lib/xiaoniezi.png"
+  grasp_center: [842, 117] # 替换为你测量的值
+  physical_width_mm: 4.0
+
+
+
+
+
+
+

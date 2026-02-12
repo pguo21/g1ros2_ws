@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "active_vision_interfaces__py",
+		"source" : "/home/ntu/g1ros2_ws/build/active_vision_interfaces/active_vision_interfaces__py"
+	}
+}

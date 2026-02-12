@@ -1,0 +1,70 @@
+[0.006s] Invoking command in '/home/ntu/g1ros2_ws/build/active_vision_interfaces': /home/ntu/.local/bin/cmake /home/ntu/g1ros2_ws/src/active_vision_interfaces -DCMAKE_INSTALL_PREFIX=/home/ntu/g1ros2_ws/install/active_vision_interfaces
+[0.059s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.059s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.059s]   CMake.
+[0.059s] 
+[0.059s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.059s]   to tell CMake that the project requires at least <min> but has been updated
+[0.059s]   to work with policies introduced by <max> or earlier.
+[0.059s] 
+[0.059s] [0m
+[0.097s] -- The C compiler identification is GNU 11.4.0
+[0.138s] -- The CXX compiler identification is GNU 11.4.0
+[0.143s] -- Detecting C compiler ABI info
+[0.187s] -- Detecting C compiler ABI info - done
+[0.198s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.199s] -- Detecting C compile features
+[0.199s] -- Detecting C compile features - done
+[0.209s] -- Detecting CXX compiler ABI info
+[0.261s] -- Detecting CXX compiler ABI info - done
+[0.273s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.274s] -- Detecting CXX compile features
+[0.275s] -- Detecting CXX compile features - done
+[0.281s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.403s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[0.469s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.471s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.476s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.510s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.538s] -- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)
+[0.562s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.800s] Error parsing '/home/ntu/g1ros2_ws/src/active_vision_interfaces/package.xml':
+[0.827s] Traceback (most recent call last):
+[0.827s]   File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 610, in parse_package_string
+[0.827s]     root = dom.parseString(data)
+[0.827s]   File "/usr/lib/python3.10/xml/dom/minidom.py", line 2000, in parseString
+[0.828s]     return expatbuilder.parseString(string)
+[0.828s]   File "/usr/lib/python3.10/xml/dom/expatbuilder.py", line 925, in parseString
+[0.828s]     return builder.parseString(string)
+[0.828s]   File "/usr/lib/python3.10/xml/dom/expatbuilder.py", line 223, in parseString
+[0.829s]     parser.Parse(string, True)
+[0.829s] xml.parsers.expat.ExpatError: not well-formed (invalid token): line 3, column 16
+[0.829s] 
+[0.829s] During handling of the above exception, another exception occurred:
+[0.829s] 
+[0.829s] Traceback (most recent call last):
+[0.829s]   File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 150, in <module>
+[0.829s]     main()
+[0.829s]   File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 53, in main
+[0.829s]     raise e
+[0.829s]   File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 49, in main
+[0.829s]     package = parse_package_string(
+[0.829s]   File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 612, in parse_package_string
+[0.829s]     raise InvalidPackage('The manifest contains invalid XML:\n%s' % ex, filename)
+[0.829s] catkin_pkg.package.InvalidPackage: Error(s) in package '/home/ntu/g1ros2_ws/src/active_vision_interfaces/package.xml':
+[0.829s] The manifest contains invalid XML:
+[0.830s] not well-formed (invalid token): line 3, column 16
+[0.838s] [31mCMake Error at /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):
+[0.838s]   execute_process(/usr/bin/python3
+[0.838s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py
+[0.838s]   /home/ntu/g1ros2_ws/src/active_vision_interfaces/package.xml
+[0.838s]   /home/ntu/g1ros2_ws/build/active_vision_interfaces/ament_cmake_core/package.cmake)
+[0.838s]   returned error code 1
+[0.838s] Call Stack (most recent call first):
+[0.838s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)
+[0.838s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:226 (ament_package_xml)
+[0.838s]   CMakeLists.txt:11 (rosidl_generate_interfaces)
+[0.838s] 
+[0.839s] [0m
+[0.839s] -- Configuring incomplete, errors occurred!
+[0.844s] Invoked command in '/home/ntu/g1ros2_ws/build/active_vision_interfaces' returned '1': /home/ntu/.local/bin/cmake /home/ntu/g1ros2_ws/src/active_vision_interfaces -DCMAKE_INSTALL_PREFIX=/home/ntu/g1ros2_ws/install/active_vision_interfaces

@@ -1,0 +1,290 @@
+[0.009s] Invoking command in '/home/ntu/g1ros2_ws/build/active_vision_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake /home/ntu/g1ros2_ws/src/active_vision_interfaces -DCMAKE_INSTALL_PREFIX=/home/ntu/g1ros2_ws/install/active_vision_interfaces
+[0.103s] -- The C compiler identification is GNU 11.4.0
+[0.143s] -- The CXX compiler identification is GNU 11.4.0
+[0.149s] -- Detecting C compiler ABI info
+[0.195s] -- Detecting C compiler ABI info - done
+[0.206s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.206s] -- Detecting C compile features
+[0.206s] -- Detecting C compile features - done
+[0.215s] -- Detecting CXX compiler ABI info
+[0.268s] -- Detecting CXX compiler ABI info - done
+[0.279s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.279s] -- Detecting CXX compile features
+[0.279s] -- Detecting CXX compile features - done
+[0.288s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.438s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[0.523s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.530s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.540s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.586s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.623s] -- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)
+[0.651s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.098s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.600s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.285s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.287s] [33mCMake Warning (dev) at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:20 (find_package):
+[2.287s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[2.287s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[2.287s]   the cmake_policy command to set the policy and suppress this warning.
+[2.287s] 
+[2.287s] Call Stack (most recent call first):
+[2.287s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[2.287s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[2.287s]   CMakeLists.txt:11 (rosidl_generate_interfaces)
+[2.287s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.287s] [0m
+[2.313s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6")
+[2.315s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[2.316s] [33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:52 (find_package):
+[2.316s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[2.316s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[2.316s]   the cmake_policy command to set the policy and suppress this warning.
+[2.316s] 
+[2.316s] Call Stack (most recent call first):
+[2.316s]   /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)
+[2.316s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[2.316s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[2.316s]   CMakeLists.txt:11 (rosidl_generate_interfaces)
+[2.316s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.316s] [0m
+[2.344s] [33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:140 (find_package):
+[2.344s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[2.344s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[2.344s]   the cmake_policy command to set the policy and suppress this warning.
+[2.344s] 
+[2.344s] Call Stack (most recent call first):
+[2.344s]   /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)
+[2.344s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[2.344s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[2.344s]   CMakeLists.txt:11 (rosidl_generate_interfaces)
+[2.344s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.344s] [0m
+[2.349s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5")
+[2.350s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.350s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[2.350s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[2.378s] -- Found PythonExtra: .so
+[2.455s] -- Configuring done (2.4s)
+[2.479s] -- Generating done (0.0s)
+[2.485s] -- Build files have been written to: /home/ntu/g1ros2_ws/build/active_vision_interfaces
+[2.491s] Invoked command in '/home/ntu/g1ros2_ws/build/active_vision_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake /home/ntu/g1ros2_ws/src/active_vision_interfaces -DCMAKE_INSTALL_PREFIX=/home/ntu/g1ros2_ws/install/active_vision_interfaces
+[2.492s] Invoking command in '/home/ntu/g1ros2_ws/build/active_vision_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake --build /home/ntu/g1ros2_ws/build/active_vision_interfaces -- -j32 -l32
+[2.567s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[2.571s] [  5%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[2.574s] [  5%] Built target ament_cmake_python_copy_active_vision_interfaces
+[2.743s] [  5%] Built target active_vision_interfaces__cpp
+[2.747s] [  7%] [32mBuilding C object CMakeFiles/active_vision_interfaces__rosidl_generator_c.dir/rosidl_generator_c/active_vision_interfaces/msg/detail/yolo_grasp_pose__functions.c.o[0m
+[2.747s] [ 10%] [32mBuilding C object CMakeFiles/active_vision_interfaces__rosidl_generator_c.dir/rosidl_generator_c/active_vision_interfaces/msg/detail/yolo_grasp_pose_array__functions.c.o[0m
+[2.748s] [ 12%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[2.748s] [ 17%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[2.748s] [ 17%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[2.779s] [ 20%] [32m[1mLinking C shared library libactive_vision_interfaces__rosidl_generator_c.so[0m
+[2.801s] [ 20%] Built target active_vision_interfaces__rosidl_generator_c
+[2.806s] [ 23%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[2.807s] [ 25%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[2.807s] [ 28%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[2.831s] running egg_info
+[2.831s] creating active_vision_interfaces.egg-info
+[2.842s] writing active_vision_interfaces.egg-info/PKG-INFO
+[2.843s] writing dependency_links to active_vision_interfaces.egg-info/dependency_links.txt
+[2.843s] writing top-level names to active_vision_interfaces.egg-info/top_level.txt
+[2.843s] writing manifest file 'active_vision_interfaces.egg-info/SOURCES.txt'
+[2.876s] reading manifest file 'active_vision_interfaces.egg-info/SOURCES.txt'
+[2.876s] writing manifest file 'active_vision_interfaces.egg-info/SOURCES.txt'
+[2.899s] [ 28%] Built target ament_cmake_python_build_active_vision_interfaces_egg
+[2.901s] [ 30%] [32mBuilding CXX object CMakeFiles/active_vision_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/active_vision_interfaces/msg/yolo_grasp_pose__type_support.cpp.o[0m
+[2.901s] [ 33%] [32mBuilding CXX object CMakeFiles/active_vision_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/active_vision_interfaces/msg/yolo_grasp_pose_array__type_support.cpp.o[0m
+[2.911s] [ 35%] [32mBuilding CXX object CMakeFiles/active_vision_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/active_vision_interfaces/msg/detail/yolo_grasp_pose__type_support.cpp.o[0m
+[2.911s] [ 38%] [32mBuilding CXX object CMakeFiles/active_vision_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/active_vision_interfaces/msg/detail/yolo_grasp_pose_array__type_support.cpp.o[0m
+[2.919s] [ 41%] [32mBuilding CXX object CMakeFiles/active_vision_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/active_vision_interfaces/msg/detail/dds_fastrtps/yolo_grasp_pose__type_support.cpp.o[0m
+[2.919s] [ 43%] [32mBuilding CXX object CMakeFiles/active_vision_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/active_vision_interfaces/msg/detail/dds_fastrtps/yolo_grasp_pose_array__type_support.cpp.o[0m
+[2.962s] [ 46%] [32mBuilding CXX object CMakeFiles/active_vision_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/active_vision_interfaces/msg/yolo_grasp_pose__type_support.cpp.o[0m
+[2.962s] [ 48%] [32mBuilding CXX object CMakeFiles/active_vision_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/active_vision_interfaces/msg/yolo_grasp_pose_array__type_support.cpp.o[0m
+[2.973s] [ 53%] [32mBuilding C object CMakeFiles/active_vision_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/active_vision_interfaces/msg/detail/yolo_grasp_pose__type_support.c.o[0m
+[2.973s] [ 53%] [32mBuilding C object CMakeFiles/active_vision_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/active_vision_interfaces/msg/detail/yolo_grasp_pose_array__type_support.c.o[0m
+[2.981s] [ 56%] [32m[1mLinking CXX shared library libactive_vision_interfaces__rosidl_typesupport_c.so[0m
+[2.989s] [ 58%] [32mBuilding CXX object CMakeFiles/active_vision_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/active_vision_interfaces/msg/detail/yolo_grasp_pose__type_support_c.cpp.o[0m
+[2.989s] [ 61%] [32mBuilding CXX object CMakeFiles/active_vision_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/active_vision_interfaces/msg/detail/yolo_grasp_pose_array__type_support_c.cpp.o[0m
+[3.006s] [ 64%] [32m[1mLinking C shared library libactive_vision_interfaces__rosidl_typesupport_introspection_c.so[0m
+[3.006s] [ 64%] Built target active_vision_interfaces__rosidl_typesupport_c
+[3.024s] [ 64%] Built target active_vision_interfaces__rosidl_typesupport_introspection_c
+[3.053s] [ 66%] [32m[1mLinking CXX shared library libactive_vision_interfaces__rosidl_typesupport_cpp.so[0m
+[3.082s] [ 66%] Built target active_vision_interfaces__rosidl_typesupport_cpp
+[3.163s] [ 69%] [32m[1mLinking CXX shared library libactive_vision_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[3.166s] [ 71%] [32m[1mLinking CXX shared library libactive_vision_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[3.205s] [ 74%] [32m[1mLinking CXX shared library libactive_vision_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[3.207s] [ 74%] Built target active_vision_interfaces__rosidl_typesupport_introspection_cpp
+[3.208s] [ 74%] Built target active_vision_interfaces__rosidl_typesupport_fastrtps_cpp
+[3.245s] [ 74%] Built target active_vision_interfaces__rosidl_typesupport_fastrtps_c
+[3.255s] [ 74%] Built target active_vision_interfaces
+[3.265s] [ 76%] [34m[1mGenerating Python code for ROS interfaces[0m
+[3.487s] [ 76%] Built target active_vision_interfaces__py
+[3.497s] [ 79%] [32mBuilding C object CMakeFiles/active_vision_interfaces__rosidl_generator_py.dir/rosidl_generator_py/active_vision_interfaces/msg/_yolo_grasp_pose_array_s.c.o[0m
+[3.497s] [ 82%] [32mBuilding C object CMakeFiles/active_vision_interfaces__rosidl_generator_py.dir/rosidl_generator_py/active_vision_interfaces/msg/_yolo_grasp_pose_s.c.o[0m
+[3.565s] [ 84%] [32m[1mLinking C shared library rosidl_generator_py/active_vision_interfaces/libactive_vision_interfaces__rosidl_generator_py.so[0m
+[3.587s] [ 84%] Built target active_vision_interfaces__rosidl_generator_py
+[3.597s] [ 89%] [32mBuilding C object CMakeFiles/active_vision_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/active_vision_interfaces/_active_vision_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[3.597s] [ 89%] [32mBuilding C object CMakeFiles/active_vision_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/active_vision_interfaces/_active_vision_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[3.598s] [ 92%] [32mBuilding C object CMakeFiles/active_vision_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/active_vision_interfaces/_active_vision_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[3.657s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/active_vision_interfaces/active_vision_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.658s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/active_vision_interfaces/active_vision_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.660s] [100%] [32m[1mLinking C shared library rosidl_generator_py/active_vision_interfaces/active_vision_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.680s] [100%] Built target active_vision_interfaces__rosidl_typesupport_c__pyext
+[3.686s] [100%] Built target active_vision_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[3.690s] [100%] Built target active_vision_interfaces__rosidl_typesupport_introspection_c__pyext
+[3.694s] Invoked command in '/home/ntu/g1ros2_ws/build/active_vision_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake --build /home/ntu/g1ros2_ws/build/active_vision_interfaces -- -j32 -l32
+[3.748s] Invoking command in '/home/ntu/g1ros2_ws/build/active_vision_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake --install /home/ntu/g1ros2_ws/build/active_vision_interfaces
+[3.813s] -- Install configuration: ""
+[3.813s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/ament_index/resource_index/rosidl_interfaces/active_vision_interfaces
+[3.813s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces
+[3.813s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg
+[3.813s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/yolo_grasp_pose_array.h
+[3.813s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/yolo_grasp_pose.h
+[3.813s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail
+[3.814s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/yolo_grasp_pose_array__type_support.h
+[3.814s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/yolo_grasp_pose__functions.c
+[3.814s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/yolo_grasp_pose_array__struct.h
+[3.814s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/yolo_grasp_pose__struct.h
+[3.814s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/yolo_grasp_pose__type_support.h
+[3.814s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/yolo_grasp_pose_array__functions.c
+[3.814s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/yolo_grasp_pose__functions.h
+[3.814s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/yolo_grasp_pose_array__functions.h
+[3.814s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/rosidl_generator_c__visibility_control.h
+[3.814s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/environment/library_path.sh
+[3.814s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/environment/library_path.dsv
+[3.814s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/lib/libactive_vision_interfaces__rosidl_generator_c.so
+[3.814s] -- Set non-toolchain portion of runtime path of "/home/ntu/g1ros2_ws/install/active_vision_interfaces/lib/libactive_vision_interfaces__rosidl_generator_c.so" to ""
+[3.814s] -- Up-to-date: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces
+[3.814s] -- Up-to-date: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg
+[3.814s] -- Up-to-date: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail
+[3.814s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/yolo_grasp_pose_array__rosidl_typesupport_fastrtps_c.h
+[3.814s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/yolo_grasp_pose__rosidl_typesupport_fastrtps_c.h
+[3.815s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[3.815s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/lib/libactive_vision_interfaces__rosidl_typesupport_fastrtps_c.so
+[3.815s] -- Set non-toolchain portion of runtime path of "/home/ntu/g1ros2_ws/install/active_vision_interfaces/lib/libactive_vision_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[3.815s] -- Up-to-date: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces
+[3.815s] -- Up-to-date: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg
+[3.815s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[3.815s] -- Up-to-date: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail
+[3.815s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/yolo_grasp_pose_array__type_support.c
+[3.815s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/yolo_grasp_pose__type_support.c
+[3.815s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/yolo_grasp_pose_array__rosidl_typesupport_introspection_c.h
+[3.815s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/yolo_grasp_pose__rosidl_typesupport_introspection_c.h
+[3.815s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/lib/libactive_vision_interfaces__rosidl_typesupport_introspection_c.so
+[3.815s] -- Set non-toolchain portion of runtime path of "/home/ntu/g1ros2_ws/install/active_vision_interfaces/lib/libactive_vision_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[3.815s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/lib/libactive_vision_interfaces__rosidl_typesupport_c.so
+[3.815s] -- Set non-toolchain portion of runtime path of "/home/ntu/g1ros2_ws/install/active_vision_interfaces/lib/libactive_vision_interfaces__rosidl_typesupport_c.so" to ""
+[3.815s] -- Up-to-date: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces
+[3.815s] -- Up-to-date: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg
+[3.815s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/yolo_grasp_pose_array.hpp
+[3.816s] -- Up-to-date: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail
+[3.816s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/yolo_grasp_pose__struct.hpp
+[3.816s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/yolo_grasp_pose__type_support.hpp
+[3.816s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/yolo_grasp_pose_array__builder.hpp
+[3.816s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/yolo_grasp_pose_array__type_support.hpp
+[3.816s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/yolo_grasp_pose__builder.hpp
+[3.816s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/yolo_grasp_pose_array__traits.hpp
+[3.816s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/yolo_grasp_pose__traits.hpp
+[3.816s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/yolo_grasp_pose_array__struct.hpp
+[3.816s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[3.816s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/yolo_grasp_pose.hpp
+[3.816s] -- Up-to-date: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces
+[3.816s] -- Up-to-date: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg
+[3.816s] -- Up-to-date: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail
+[3.816s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/dds_fastrtps
+[3.816s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/yolo_grasp_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[3.816s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/yolo_grasp_pose_array__rosidl_typesupport_fastrtps_cpp.hpp
+[3.816s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[3.816s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/lib/libactive_vision_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[3.816s] -- Set non-toolchain portion of runtime path of "/home/ntu/g1ros2_ws/install/active_vision_interfaces/lib/libactive_vision_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[3.816s] -- Up-to-date: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces
+[3.817s] -- Up-to-date: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg
+[3.817s] -- Up-to-date: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail
+[3.817s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/yolo_grasp_pose_array__type_support.cpp
+[3.817s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/yolo_grasp_pose_array__rosidl_typesupport_introspection_cpp.hpp
+[3.817s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/yolo_grasp_pose__rosidl_typesupport_introspection_cpp.hpp
+[3.817s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/include/active_vision_interfaces/active_vision_interfaces/msg/detail/yolo_grasp_pose__type_support.cpp
+[3.817s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/lib/libactive_vision_interfaces__rosidl_typesupport_introspection_cpp.so
+[3.817s] -- Set non-toolchain portion of runtime path of "/home/ntu/g1ros2_ws/install/active_vision_interfaces/lib/libactive_vision_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[3.817s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/lib/libactive_vision_interfaces__rosidl_typesupport_cpp.so
+[3.817s] -- Set non-toolchain portion of runtime path of "/home/ntu/g1ros2_ws/install/active_vision_interfaces/lib/libactive_vision_interfaces__rosidl_typesupport_cpp.so" to ""
+[3.817s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/environment/pythonpath.sh
+[3.817s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/environment/pythonpath.dsv
+[3.817s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces-0.0.0-py3.10.egg-info
+[3.817s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt
+[3.817s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt
+[3.817s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces-0.0.0-py3.10.egg-info/top_level.txt
+[3.817s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces-0.0.0-py3.10.egg-info/PKG-INFO
+[3.817s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces
+[3.817s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces/__init__.py
+[3.818s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces/_active_vision_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[3.818s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces/active_vision_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[3.818s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces/msg
+[3.818s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces/msg/__init__.py
+[3.818s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces/msg/_yolo_grasp_pose_array.py
+[3.818s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces/msg/_yolo_grasp_pose.py
+[3.818s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces/msg/_yolo_grasp_pose_s.c
+[3.818s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces/msg/_yolo_grasp_pose_array_s.c
+[3.818s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces/libactive_vision_interfaces__rosidl_generator_py.so
+[3.818s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces/active_vision_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[3.818s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces/_active_vision_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[3.818s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces/active_vision_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[3.818s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces/_active_vision_interfaces_s.ep.rosidl_typesupport_c.c
+[3.854s] Listing '/home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces'...
+[3.855s] Compiling '/home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces/__init__.py'...
+[3.855s] Listing '/home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces/msg'...
+[3.855s] Compiling '/home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces/msg/__init__.py'...
+[3.855s] Compiling '/home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces/msg/_yolo_grasp_pose.py'...
+[3.855s] Compiling '/home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces/msg/_yolo_grasp_pose_array.py'...
+[3.857s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces/active_vision_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[3.858s] -- Set non-toolchain portion of runtime path of "/home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces/active_vision_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.858s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces/active_vision_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[3.858s] -- Set non-toolchain portion of runtime path of "/home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces/active_vision_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.858s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces/active_vision_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[3.858s] -- Set non-toolchain portion of runtime path of "/home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages/active_vision_interfaces/active_vision_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.858s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/lib/libactive_vision_interfaces__rosidl_generator_py.so
+[3.858s] -- Set non-toolchain portion of runtime path of "/home/ntu/g1ros2_ws/install/active_vision_interfaces/lib/libactive_vision_interfaces__rosidl_generator_py.so" to ""
+[3.858s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/msg/YoloGraspPose.idl
+[3.858s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/msg/YoloGraspPoseArray.idl
+[3.858s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/msg/YoloGraspPose.msg
+[3.858s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/msg/YoloGraspPoseArray.msg
+[3.859s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/ament_index/resource_index/package_run_dependencies/active_vision_interfaces
+[3.859s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/ament_index/resource_index/parent_prefix_path/active_vision_interfaces
+[3.859s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/environment/ament_prefix_path.sh
+[3.859s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/environment/ament_prefix_path.dsv
+[3.859s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/environment/path.sh
+[3.859s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/environment/path.dsv
+[3.859s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/local_setup.bash
+[3.859s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/local_setup.sh
+[3.859s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/local_setup.zsh
+[3.859s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/local_setup.dsv
+[3.859s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/package.dsv
+[3.859s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/ament_index/resource_index/packages/active_vision_interfaces
+[3.859s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/cmake/export_active_vision_interfaces__rosidl_generator_cExport.cmake
+[3.859s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/cmake/export_active_vision_interfaces__rosidl_generator_cExport-noconfig.cmake
+[3.859s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/cmake/export_active_vision_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[3.859s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/cmake/export_active_vision_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[3.859s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/cmake/active_vision_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[3.859s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/cmake/active_vision_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[3.859s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/cmake/active_vision_interfaces__rosidl_typesupport_cExport.cmake
+[3.859s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/cmake/active_vision_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[3.860s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/cmake/export_active_vision_interfaces__rosidl_generator_cppExport.cmake
+[3.860s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/cmake/export_active_vision_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[3.860s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/cmake/export_active_vision_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[3.860s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/cmake/active_vision_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[3.860s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/cmake/active_vision_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[3.860s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/cmake/active_vision_interfaces__rosidl_typesupport_cppExport.cmake
+[3.860s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/cmake/active_vision_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[3.860s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/cmake/export_active_vision_interfaces__rosidl_generator_pyExport.cmake
+[3.860s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/cmake/export_active_vision_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[3.860s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/cmake/rosidl_cmake-extras.cmake
+[3.860s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[3.860s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[3.860s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[3.860s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[3.860s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[3.860s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[3.860s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/cmake/active_vision_interfacesConfig.cmake
+[3.860s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/cmake/active_vision_interfacesConfig-version.cmake
+[3.860s] -- Installing: /home/ntu/g1ros2_ws/install/active_vision_interfaces/share/active_vision_interfaces/package.xml
+[3.862s] Invoked command in '/home/ntu/g1ros2_ws/build/active_vision_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake --install /home/ntu/g1ros2_ws/build/active_vision_interfaces

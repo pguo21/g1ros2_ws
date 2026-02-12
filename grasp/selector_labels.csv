@@ -1,0 +1,266 @@
+image_name,instance_id,class_id,x_h,y_h
+image_0000.jpg,0,small niezi,339,284
+image_0001.jpg,0,small niezi,343,288
+image_0002.jpg,0,small niezi,349,285
+image_0003.jpg,0,small niezi,350,284
+image_0004.jpg,0,small niezi,355,275
+image_0005.jpg,0,jiandao,381,268
+image_0006.jpg,0,jiandao,343,307
+image_0007.jpg,0,jiandao,312,284
+image_0008.jpg,0,jiandao,332,251
+image_0009.jpg,0,jiandao,310,266
+image_0010.jpg,0,wangoujian,314,265
+image_0011.jpg,0,wangoujian,333,249
+image_0012.jpg,0,wangoujian,313,278
+image_0013.jpg,0,wangoujian,365,264
+image_0014.jpg,0,wangoujian,351,294
+image_0015.jpg,0,qianzi,359,246
+image_0016.jpg,0,qianzi,384,253
+image_0017.jpg,0,qianzi,391,315
+image_0018.jpg,0,qianzi,335,321
+image_0019.jpg,0,qianzi,300,247
+image_0020.jpg,0,niezi,319,282
+image_0021.jpg,0,niezi,340,270
+image_0022.jpg,0,niezi,342,263
+image_0023.jpg,0,niezi,338,268
+image_0024.jpg,0,niezi,346,268
+image_0025.jpg,0,niezi,345,266
+image_0026.jpg,0,niezi,349,249
+image_0027.jpg,0,niezi,364,254
+image_0028.jpg,0,daobing,357,272
+image_0029.jpg,0,daobing,354,266
+image_0030.jpg,0,lagou,340,268
+image_0031.jpg,0,lagou,355,273
+image_0032.jpg,0,lagou,355,281
+image_0033.jpg,0,lagou,358,275
+image_0034.jpg,0,lagou,356,276
+image_0035.jpg,0,small niezi,354,251
+image_0036.jpg,0,small niezi,369,257
+image_0037.jpg,0,small niezi,376,252
+image_0038.jpg,0,small niezi,374,247
+image_0039.jpg,0,small niezi,382,263
+image_0040.jpg,0,jiandao,322,248
+image_0041.jpg,0,jiandao,321,279
+image_0042.jpg,0,wangoujian,341,261
+image_0043.jpg,0,qianzi,330,228
+image_0044.jpg,0,qianzi,381,261
+image_0045.jpg,0,niezi,359,234
+image_0046.jpg,0,niezi,368,236
+image_0047.jpg,0,niezi,355,240
+image_0048.jpg,0,niezi,352,237
+image_0049.jpg,0,niezi,361,247
+image_0050.jpg,0,niezi,352,240
+image_0051.jpg,0,niezi,364,235
+image_0052.jpg,0,daobing,340,236
+image_0053.jpg,0,daobing,350,238
+image_0054.jpg,0,lagou,362,237
+image_0055.jpg,0,lagou,361,237
+image_0056.jpg,0,lagou,359,238
+image_0057.jpg,0,lagou,367,242
+image_0058.jpg,0,lagou,367,238
+image_0059.jpg,0,lagou,374,240
+image_0060.jpg,0,lagou,364,238
+image_0061.jpg,0,lagou,361,245
+image_0062.jpg,0,small niezi,334,146
+image_0063.jpg,0,small niezi,345,144
+image_0064.jpg,0,small niezi,353,148
+image_0065.jpg,0,small niezi,360,141
+image_0066.jpg,0,small niezi,340,140
+image_0067.jpg,0,small niezi,355,155
+image_0068.jpg,0,small niezi,331,173
+image_0069.jpg,0,wangoujian,342,172
+image_0070.jpg,0,wangoujian,379,248
+image_0071.jpg,0,wangoujian,372,252
+image_0072.jpg,0,wangoujian,358,247
+image_0073.jpg,0,wangoujian,344,232
+image_0074.jpg,0,wangoujian,346,199
+image_0075.jpg,0,qianzi,372,144
+image_0076.jpg,0,qianzi,338,150
+image_0077.jpg,0,qianzi,335,154
+image_0078.jpg,0,qianzi,298,214
+image_0079.jpg,0,small niezi,356,167
+image_0080.jpg,0,small niezi,338,179
+image_0081.jpg,0,small niezi,332,195
+image_0082.jpg,0,small niezi,341,200
+image_0083.jpg,0,wangoujian,393,224
+image_0084.jpg,0,wangoujian,401,198
+image_0085.jpg,0,wangoujian,339,173
+image_0086.jpg,0,wangoujian,366,209
+image_0087.jpg,0,jiandao,321,141
+image_0088.jpg,0,qianzi,314,159
+image_0089.jpg,0,qianzi,270,197
+image_0090.jpg,0,qianzi,397,200
+image_0091.jpg,0,qianzi,394,170
+image_0092.jpg,0,qianzi,396,150
+image_0093.jpg,2,qianzi,263,242
+image_0093.jpg,0,jiandao,312,195
+image_0093.jpg,3,small niezi,381,209
+image_0093.jpg,1,wangoujian,384,243
+image_0094.jpg,4,qianzi,280,216
+image_0094.jpg,3,lagou,317,277
+image_0094.jpg,5,niezi,415,266
+image_0094.jpg,1,wangoujian,403,226
+image_0094.jpg,6,small niezi,380,208
+image_0094.jpg,2,daobing,366,180
+image_0094.jpg,0,jiandao,307,187
+image_0095.jpg,0,qianzi,243,210
+image_0095.jpg,4,lagou,301,261
+image_0095.jpg,5,daobing,350,227
+image_0095.jpg,2,jiandao,278,172
+image_0095.jpg,3,small niezi,373,183
+image_0095.jpg,1,wangoujian,405,226
+image_0095.jpg,6,niezi,400,261
+image_0096.jpg,4,qianzi,239,240
+image_0096.jpg,3,jiandao,313,298
+image_0096.jpg,1,lagou,337,227
+image_0096.jpg,6,small niezi,311,204
+image_0096.jpg,0,daobing,316,179
+image_0096.jpg,5,niezi,399,245
+image_0096.jpg,2,wangoujian,413,218
+image_0097.jpg,4,jiandao,313,299
+image_0097.jpg,0,wangoujian,411,216
+image_0097.jpg,6,niezi,354,233
+image_0097.jpg,2,lagou,296,238
+image_0097.jpg,1,qianzi,266,174
+image_0097.jpg,3,daobing,332,183
+image_0097.jpg,5,small niezi,299,203
+image_0098.jpg,4,jiandao,281,285
+image_0098.jpg,3,lagou,296,240
+image_0098.jpg,1,qianzi,268,189
+image_0098.jpg,0,wangoujian,387,205
+image_0098.jpg,2,daobing,336,185
+image_0098.jpg,6,small niezi,299,204
+image_0098.jpg,5,niezi,361,231
+image_0099.jpg,1,qianzi,241,212
+image_0099.jpg,0,jiandao,307,299
+image_0099.jpg,2,daobing,377,296
+image_0099.jpg,3,niezi,416,207
+image_0099.jpg,5,wangoujian,429,247
+image_0099.jpg,6,lagou,363,231
+image_0099.jpg,4,small niezi,310,206
+image_0100.jpg,3,niezi,261,200
+image_0100.jpg,5,daobing,281,266
+image_0100.jpg,0,jiandao,308,298
+image_0100.jpg,2,wangoujian,429,246
+image_0100.jpg,1,qianzi,372,176
+image_0100.jpg,4,lagou,330,211
+image_0100.jpg,6,small niezi,300,230
+image_0101.jpg,4,niezi,231,281
+image_0101.jpg,2,wangoujian,295,207
+image_0101.jpg,5,daobing,282,232
+image_0101.jpg,0,jiandao,329,291
+image_0101.jpg,1,qianzi,404,225
+image_0101.jpg,3,lagou,362,197
+image_0102.jpg,3,qianzi,295,205
+image_0102.jpg,5,niezi,231,281
+image_0102.jpg,4,lagou,339,253
+image_0102.jpg,6,small niezi,295,260
+image_0102.jpg,0,wangoujian,388,309
+image_0102.jpg,1,daobing,403,244
+image_0102.jpg,2,jiandao,350,209
+image_0103.jpg,5,niezi,226,280
+image_0103.jpg,4,qianzi,330,316
+image_0103.jpg,0,wangoujian,389,311
+image_0103.jpg,1,daobing,402,243
+image_0103.jpg,3,jiandao,346,210
+image_0103.jpg,2,lagou,307,209
+image_0104.jpg,5,niezi,228,281
+image_0104.jpg,4,qianzi,329,318
+image_0104.jpg,2,wangoujian,388,310
+image_0104.jpg,3,daobing,400,244
+image_0104.jpg,1,jiandao,365,185
+image_0104.jpg,0,lagou,293,222
+image_0104.jpg,6,small niezi,296,261
+image_0105.jpg,6,niezi,234,281
+image_0105.jpg,3,qianzi,316,329
+image_0105.jpg,1,wangoujian,389,308
+image_0105.jpg,4,daobing,404,243
+image_0105.jpg,2,lagou,326,219
+image_0105.jpg,0,jiandao,364,184
+image_0105.jpg,5,small niezi,296,261
+image_0106.jpg,5,lagou,283,200
+image_0106.jpg,6,small niezi,296,258
+image_0106.jpg,4,niezi,325,248
+image_0106.jpg,1,daobing,342,209
+image_0106.jpg,2,wangoujian,330,320
+image_0106.jpg,0,qianzi,438,291
+image_0106.jpg,3,jiandao,442,219
+image_0107.jpg,3,lagou,272,216
+image_0107.jpg,4,daobing,334,201
+image_0107.jpg,1,jiandao,421,197
+image_0107.jpg,5,qianzi,435,244
+image_0107.jpg,0,wangoujian,339,291
+image_0107.jpg,2,niezi,311,240
+image_0108.jpg,4,small niezi,323,206
+image_0108.jpg,2,lagou,273,221
+image_0108.jpg,1,jiandao,422,198
+image_0108.jpg,5,qianzi,438,247
+image_0108.jpg,0,wangoujian,339,292
+image_0108.jpg,3,niezi,311,240
+image_0109.jpg,4,small niezi,325,213
+image_0109.jpg,2,lagou,273,216
+image_0109.jpg,1,wangoujian,340,293
+image_0109.jpg,5,qianzi,429,198
+image_0109.jpg,0,jiandao,384,189
+image_0109.jpg,3,niezi,309,239
+image_0110.jpg,2,small niezi,324,211
+image_0110.jpg,0,jiandao,385,189
+image_0110.jpg,4,lagou,429,196
+image_0110.jpg,1,wangoujian,339,291
+image_0111.jpg,1,daobing,302,244
+image_0111.jpg,3,small niezi,324,210
+image_0111.jpg,2,qianzi,431,197
+image_0111.jpg,0,wangoujian,341,292
+image_0112.jpg,4,small niezi,258,238
+image_0112.jpg,3,wangoujian,285,245
+image_0112.jpg,5,daobing,305,212
+image_0112.jpg,1,lagou,333,232
+image_0112.jpg,0,qianzi,389,170
+image_0112.jpg,2,jiandao,414,235
+image_0112.jpg,6,niezi,368,274
+image_0113.jpg,0,lagou,308,194
+image_0113.jpg,5,small niezi,256,235
+image_0113.jpg,4,wangoujian,294,287
+image_0113.jpg,1,qianzi,377,167
+image_0113.jpg,3,jiandao,416,235
+image_0113.jpg,6,niezi,360,273
+image_0113.jpg,2,daobing,298,237
+image_0114.jpg,6,jiandao,245,196
+image_0114.jpg,0,wangoujian,296,289
+image_0114.jpg,2,qianzi,411,201
+image_0114.jpg,5,niezi,370,273
+image_0114.jpg,3,lagou,327,202
+image_0114.jpg,1,daobing,300,239
+image_0114.jpg,4,small niezi,355,201
+image_0115.jpg,1,jiandao,234,231
+image_0115.jpg,2,wangoujian,298,263
+image_0115.jpg,6,niezi,329,256
+image_0115.jpg,5,qianzi,408,202
+image_0115.jpg,0,lagou,321,182
+image_0115.jpg,4,daobing,296,230
+image_0115.jpg,3,small niezi,341,236
+image_0116.jpg,4,lagou,359,245
+image_0116.jpg,0,qianzi,401,184
+image_0116.jpg,6,small niezi,336,213
+image_0116.jpg,1,daobing,298,236
+image_0116.jpg,5,niezi,335,259
+image_0116.jpg,2,wangoujian,297,266
+image_0116.jpg,3,jiandao,234,231
+image_0117.jpg,0,qianzi,400,185
+image_0117.jpg,3,jiandao,333,182
+image_0117.jpg,5,daobing,318,226
+image_0117.jpg,6,small niezi,348,210
+image_0117.jpg,2,lagou,274,227
+image_0117.jpg,4,wangoujian,296,266
+image_0117.jpg,1,niezi,357,249
+image_0118.jpg,3,daobing,314,225
+image_0118.jpg,1,lagou,273,230
+image_0118.jpg,2,jiandao,332,183
+image_0118.jpg,0,qianzi,397,184
+image_0118.jpg,4,small niezi,343,210
+image_0119.jpg,2,jiandao,302,163
+image_0119.jpg,4,niezi,334,180
+image_0119.jpg,5,small niezi,317,224
+image_0119.jpg,3,daobing,291,244
+image_0119.jpg,1,wangoujian,367,231
+image_0119.jpg,0,qianzi,409,181
